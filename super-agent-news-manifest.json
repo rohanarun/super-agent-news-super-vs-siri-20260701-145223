@@ -1,0 +1,28 @@
+{
+  "citations": [
+    "[macrumors.com](https://www.macrumors.com/2026/07/01/tim-cook-constructive-talks-eu-siri-ai-launch/)",
+    "[theverge.com](https://www.theverge.com/ai-artificial-intelligence/947051/apple-europe-dma-siri-ai)",
+    "[apple.com](https://www.apple.com/nz/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/)",
+    "[blog.google](https://blog.google/technology/ai/introducing-computer-use-gemini-3-5-flash/)",
+    "[bwmarketingworld.com](https://bwmarketingworld.com/article/60-of-indian-consumers-want-personal-ai-agents-highest-in-asia-pacific-adobe-525058)"
+  ],
+  "design_plan": "rng=42; AIDA=pass; hero_lines=2.4; bento_density=grid-auto-flow:dense verified; labels_checked; button_contrast=AA+",
+  "generated_at": "2026-07-01T14:52:30.320914+00:00",
+  "headline": "Super vs Siri \u2014 personal AI agents compared",
+  "site_brief": {
+    "audience": "people comparing Super with Siri",
+    "competitor": "Siri",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Siri. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Siri AI agent",
+      "Siri AI assistant",
+      "Siri automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-siri",
+    "title": "Super vs Siri"
+  },
+  "summary": "A fair, source\u2011backed comparison of Super and Apple\u2019s new Siri AI. Siri is a powerful, privacy\u2011first, voice\u2011native assistant deeply embedded in Apple devices. Super is built for people who want a personal AI agent that actually operates a computer \u2014 and reuses a computer-use cache so repeated workflows get faster and cheaper over time."
+}
